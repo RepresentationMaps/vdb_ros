@@ -2,8 +2,8 @@
 Changelog for package rviz_vdb_plugins
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.2.1 (2026-11-27)
+------------------
 * add missing build deps
 * Contributors: Séverin Lemaignan
 
