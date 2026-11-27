@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>rviz_vdb_plugins</name>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <description>rviz2 display for OpenVDB grids (vdb_msgs/VdbGrid): surface / all voxels / leaf blocks as instanced boxes, coloured and filtered by the grid's value legend. Includes a synthetic test publisher.</description>
   <maintainer email="severin@guakamole.org">Séverin Lemaignan</maintainer>
   <license>Apache-2.0</license>

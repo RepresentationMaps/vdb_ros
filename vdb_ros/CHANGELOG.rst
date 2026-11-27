@@ -2,8 +2,8 @@
 Changelog for package vdb_ros
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.2.0 (2026-11-27)
+------------------
 * vdb_ros: OpenVDB grids over ROS 2 (vdb_msgs, vdb_ros) and in rviz2 (rviz_vdb_plugins)
   - vdb_msgs/VdbGrid: one grid as an OpenVDB stream, compressed (blosc/zip),
   with an optional value -> labels legend (ValueLabels); delta fields
