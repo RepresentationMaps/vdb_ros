@@ -1,0 +1,12 @@
+<library path="rviz_vdb_plugins">
+  <class
+    name="rviz_vdb_plugins/VdbGrid"
+    type="rviz_vdb_plugins::VdbGridDisplay"
+    base_class_type="rviz_common::Display">
+    <description>
+      Displays an OpenVDB grid (vdb_msgs/msg/VdbGrid) as boxes: surface voxels, all voxels or
+      leaf blocks, coloured by label, value, height or a flat colour, filtered by label globs.
+    </description>
+    <message_type>vdb_msgs/msg/VdbGrid</message_type>
+  </class>
+</library>
