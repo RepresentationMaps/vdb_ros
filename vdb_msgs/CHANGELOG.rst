@@ -2,6 +2,9 @@
 Changelog for package vdb_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.2.0 (2026-11-27)
 ------------------
 * vdb_ros: OpenVDB grids over ROS 2 (vdb_msgs, vdb_ros) and in rviz2 (rviz_vdb_plugins)
