@@ -17,6 +17,9 @@
   <depend>vdb_msgs</depend>
   <depend>vdb_ros</depend>
   <depend>libopenvdb-dev</depend>
+  <!-- FindOpenVDB.cmake does find_package(Boost COMPONENTS iostreams), but
+       libopenvdb-dev does not pull in the Boost headers -->
+  <depend>libboost-iostreams-dev</depend>
   <depend>tbb</depend>
   <depend>qt6-base-dev</depend>
 

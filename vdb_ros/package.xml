@@ -10,6 +10,9 @@
   <buildtool_depend>ament_cmake</buildtool_depend>
   <depend>vdb_msgs</depend>
   <depend>libopenvdb-dev</depend>
+  <!-- FindOpenVDB.cmake does find_package(Boost COMPONENTS iostreams), but
+       libopenvdb-dev does not pull in the Boost headers -->
+  <depend>libboost-iostreams-dev</depend>
   <depend>tbb</depend>
   <test_depend>ament_cmake_gtest</test_depend>
 
